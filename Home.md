@@ -2,15 +2,19 @@ Welcome to the tweechable_final wiki!
 
 ## FAQ Part I - Basics
 1. what do you do?
+
 Tweechable is a twitter bot that takes the emotional burden out of responding to ignorant comments
 
 2. who is your target audience? 
+
 female journalists and black civil rights activists
 
 3. what is your mission?
+
 safeguard civil discourse by protecting marginalized voices and elevating social norms 
 
 4. how do you measure impact?
+
 focus is on helping targets of microaggressions, so something like:
   + % of users who receive microaggressions who use Tweechable >= 1x/month
   + % of microaggressive tweets that receive a Tweechable response
